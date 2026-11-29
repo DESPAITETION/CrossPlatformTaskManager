@@ -31,3 +31,6 @@ SOURCES += \
 
 FORMS += \
     MainWindow.ui
+
+unix:!macx: LIBS += -lstdc++fs
+
