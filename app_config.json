@@ -1,0 +1,8 @@
+{
+  "dbPath": "taskmanager.db",
+  "defaultProfile": "Default",
+  "fallbackRefreshRateSec": 1,
+  "criticalRamThresholdPercent": 90.0,
+  "uiLanguage": "ru_RU",
+  "walMode": true
+}

@@ -1,0 +1,14 @@
+build/
+.vscode/
+*.exe
+taskmanager
+*.o
+*.obj
+*.user
+Makefile*
+moc_*.cpp
+ui_*.h
+*.csv
+taskmanager.db
+taskmanager.db-wal
+taskmanager.db-shm
